@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 8aaebaa239fa14c1cf5eb03fd99189ca_081c5f19d85f11f19232525400248c00
-    ReservedCode1: Dyy6ixsDvCi7s6V02KFF3kckmFl2aY9mYle4UA3GWqKAURBJ+dpPAVaMkP78nTlne5IFvdH8nGOx/yyFF/TLUwXJKHBYtZNqBeExOm0BODRofKR3hugN+Px9+l4eB2m43plKgphyjw3hqTBuArEgQ4fvdMG5041ufRbeaEH60+sJKk3ldXLCx5ZR8UA=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 8aaebaa239fa14c1cf5eb03fd99189ca_081c5f19d85f11f19232525400248c00
-    ReservedCode2: Dyy6ixsDvCi7s6V02KFF3kckmFl2aY9mYle4UA3GWqKAURBJ+dpPAVaMkP78nTlne5IFvdH8nGOx/yyFF/TLUwXJKHBYtZNqBeExOm0BODRofKR3hugN+Px9+l4eB2m43plKgphyjw3hqTBuArEgQ4fvdMG5041ufRbeaEH60+sJKk3ldXLCx5ZR8UA=
----
-
 # 数据覆盖与更新时间审计（核查日期 2026-11-04）
 
 结论：四类核心数据源均可覆盖到 **2026-09**，季度分析窗口可扩展为 **2023Q1 – 2026Q3（15 个季度 / 45 个月）**。

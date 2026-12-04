@@ -1,16 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 8aaebaa239fa14c1cf5eb03fd99189ca_e1f2636ad93411f19232525400248c00
-    ReservedCode1: TryB/te/1+uEZRpGQndRxbR3dm05TgDZoI8sWkPWadcba5RbJ8NKCTt+vADrRaKbA9NRAekbEdAdOu1SPr/uk+2+0lQTunVsWnkk5e/ow9bfsaZFQ4nqe26fbJXIwiCzQQ1ZJ2crEYlvUS6bahMJ0tyIZJUgBiiZWPQa5gHJE93mAgfXr95oOV/SrbQ=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 8aaebaa239fa14c1cf5eb03fd99189ca_e1f2636ad93411f19232525400248c00
-    ReservedCode2: TryB/te/1+uEZRpGQndRxbR3dm05TgDZoI8sWkPWadcba5RbJ8NKCTt+vADrRaKbA9NRAekbEdAdOu1SPr/uk+2+0lQTunVsWnkk5e/ow9bfsaZFQ4nqe26fbJXIwiCzQQ1ZJ2crEYlvUS6bahMJ0tyIZJUgBiiZWPQa5gHJE93mAgfXr95oOV/SrbQ=
----
-
-
-
 # CISC7204 Class E Team 01 - Visitor Arrivals, Hotel Occupancy and Bus Ridership in Macao
 
 This repository holds everything behind the team proposal
@@ -28,9 +15,10 @@ The final proposal deliverables are in `Proposal/`; the figures used in that pro
 (`figures/fig1_general_trend.png` to `figures/fig6_workplan.png`) are drawn by code cells 19-24 of
 `notebooks/cisc7204_pipeline_M3.ipynb`. The other notebooks are separate team-member working or
 extended-analysis material and are not required to reproduce the proposal document.
-`notebooks/cisc7204_pipeline_M3.ipynb` is the preferred extended analysis notebook; the
-`Visualization_updated` notebook is retained as individual work and now points to the pipeline
-notebook for the six figures it used to duplicate. The former
+`notebooks/cisc7204_pipeline_M3.ipynb` is the preferred extended analysis notebook, and
+`notebooks/CISC7204_ClassE_Team01_Visualization.ipynb` is the visualisation notebook that draws the
+ten analytical figures of the final report; it now points to the pipeline notebook for the six
+figures it used to duplicate. The former
 `notebooks/cisc7204_proposal_figures_colour.ipynb` was removed on 2026-11-28: its six drawing cells
 were a 86-95% textual copy of pipeline code cells 19-24 writing the same six file names.
 
@@ -137,6 +125,7 @@ network access to retrieve it again.
 | `scripts/sync_dashboard_data.py` | Copies the panels from `data_processed/` into `Dashboard/data/`, MD5 compared; `--check` verifies only |
 | `figures/fig1_general_trend.png` ... `fig6_workplan.png` | The six figure files embedded in the proposal, in proposal order; drawn by code cells 19-24 of the pipeline notebook below |
 | `notebooks/cisc7204_pipeline_M3.ipynb` | Main analysis pipeline: cleaning, panels, matching layer, Figures 1-14 as drawn in Sections 12, 14 and 15, the six proposal figures (code cells 19-24) and the 24-district map with its interactive twin (Section 15) |
+| `notebooks/CISC7204_ClassE_Team01_Visualization.ipynb` | Visualisation notebook, delivered with its execution outputs: the ten analytical figures of the final report (Figures 3, 4, 7, 8, 9, 11, 17, 20, 21, 24) and the H1-H3 tests; 21 code cells, 0 errors, 0 unexecuted |
 | `scripts/build_period_analysis.py` | Builds period tables and optional blocks. The pipeline notebook calls it before plotting Section 14, including the matched January–September shift tables |
 | `figures/fig7_*.png` ... `fig13_*.png` | The seven extra figures drawn by Section 14 - **not** embedded in the proposal |
 | `scripts/build_district_map.py` | Legacy: first built the 24-district geometry layer, its indicators and Figure 14. Section 15 of the notebook now builds all three from the panel it already holds |
@@ -228,7 +217,7 @@ column, so the zone mapping no longer needs a second table. Figures that describ
 | code cell 24 | `figures/fig6_workplan.png` | still draws the file | hard-coded work plan | The four-week delivery plan, bar length = duration, red outline = critical chain |
 
 Figures 1-5 and Figure 8 were drawn twice, once here and once in
-`notebooks/CISC7204_ClassE_Team01_Visualization_updated.ipynb`. The six objects are visitor
+`notebooks/CISC7204_ClassE_Team01_Visualization.ipynb`. The six objects are visitor
 arrivals and bus ridership only — arrivals, bus trips, the per-visitor ratio, the zone and hour
 shares of demand against scheduled supply, the district × hour head count and the seasonal index —
 and the earlier source of those measurements is this pipeline. The drawing code therefore lives here rather than there: a full
@@ -275,7 +264,7 @@ proposal).
 ### H1-H3 at a glance
 
 All three hypotheses are tested on the 36-month window (2023-01..2025-12) inside
-`notebooks/CISC7204_ClassE_Team01_Visualization_updated.ipynb`; cell numbers below count
+`notebooks/CISC7204_ClassE_Team01_Visualization.ipynb`; cell numbers below count
 code cells only.
 
 | Hypothesis | Test | Result | Notebook / cell |
@@ -428,5 +417,3 @@ reference list.
 
 Raw downloads are never overwritten; cleaning decisions are recorded in the data
 dictionaries handed in with the report.
-*(AI-generated content, for reference only.)*
-*(AI-generated content, for reference only.)*

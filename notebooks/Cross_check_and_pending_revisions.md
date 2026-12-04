@@ -9,7 +9,7 @@ Artifacts compared:
 | Artifact | Role |
 | --- | --- |
 | `Proposal/CISC7204_ClassE_Team01_Proposal.docx` (+ `.pdf` re-exported 2026-11-24) | the written deliverable |
-| `notebooks/CISC7204_ClassE_Team01_Visualization_updated.ipynb` | ten figures (Figures 3, 4, 7, 8, 9, 11, 17, 20, 21, 24 of the report) and the H1-H3 tests (48 cells, 27 of them code, executed top to bottom, 0 errors, 0 unexecuted) |
+| `notebooks/CISC7204_ClassE_Team01_Visualization.ipynb` | ten figures (Figures 3, 4, 7, 8, 9, 11, 17, 20, 21, 24 of the report) and the H1-H3 tests (48 cells, 27 of them code, executed top to bottom, 0 errors, 0 unexecuted) |
 | `notebooks/cisc7204_pipeline_M3.ipynb` | cleaning, integration, the six proposal figures, and `fig7`-`fig14` (83 cells, 40 of them code, all executed 2026-11-28, 0 errors) |
 | `notebooks/cisc7204_proposal_figures_colour.ipynb` | the original colour set of the six proposal figures |
 | `data_processed/*.csv` | the single source of every number below |

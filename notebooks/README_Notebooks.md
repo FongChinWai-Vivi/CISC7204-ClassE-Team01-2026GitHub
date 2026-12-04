@@ -1,14 +1,3 @@
----
-AIGC:
-    Label: "1"
-    ContentProducer: 001191440300708461136T1XGW3
-    ProduceID: 5480d5b254a487a11b77a101419fe1ce_e53b416aebbd11f1961f525400f8a581
-    ReservedCode1: GgbdYew4ZqQvbPauaBd5hGGEawcNJrjn72l9RYe0yb9mpq7P1vswhW8yMeKoqp6wWJ23/3y8l6LCIRDlRrixp1GQSSKXCoWHpHGdMvWN5IyeUCKJRU42Oj9xvl7mmbzxMAAYUpqYNhH+7SU3VnQrph8Aout7HGtlw9oLTIfS9m4YHrXuqKRqE04uo6Y=
-    ContentPropagator: 001191440300708461136T1XGW3
-    PropagateID: 5480d5b254a487a11b77a101419fe1ce_e53b416aebbd11f1961f525400f8a581
-    ReservedCode2: GgbdYew4ZqQvbPauaBd5hGGEawcNJrjn72l9RYe0yb9mpq7P1vswhW8yMeKoqp6wWJ23/3y8l6LCIRDlRrixp1GQSSKXCoWHpHGdMvWN5IyeUCKJRU42Oj9xvl7mmbzxMAAYUpqYNhH+7SU3VnQrph8Aout7HGtlw9oLTIfS9m4YHrXuqKRqE04uo6Y=
----
-
 # Notebooks — Usage Guide
 
 This file documents the two Jupyter notebooks that produce every figure and every table of the
@@ -53,7 +42,6 @@ deliberately does not re-clean the raw files.
 ---
 
 
-
 ## 2. Order of execution and data dependency
 
 Run M3 first, then the visualisation notebook. The dependency is one-way and hard: the
@@ -80,7 +68,6 @@ If the visualisation notebook is opened first on a clean clone, it stops at the 
 `FileNotFoundError` — that is the intended failure, not a bug.
 
 ---
-
 
 
 ## 3. Dependencies and versions
@@ -114,7 +101,6 @@ Packages needed: `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`, `openpyxl`
 `nbformat`, `nbconvert`, `ipykernel` for headless execution.
 
 ---
-
 
 
 ## 4. Where the data files must sit
@@ -164,7 +150,6 @@ Everything is committed, so the notebooks run offline. Network access is needed 
 ---
 
 
-
 ## 5. How to run
 
 Select the kernel of the interpreter that has the packages above (on this machine
@@ -196,7 +181,6 @@ once the panels exist.
 ---
 
 
-
 ## 6. What each run writes
 
 
@@ -221,7 +205,6 @@ writes and explicitly excludes these six (they are the "legacy" files in its not
 ---
 
 
-
 ## 7. Pitfalls worth knowing
 
 1. **Kernel.** Use the interpreter that has `openpyxl` and `seaborn` installed. Without `openpyxl`
@@ -244,15 +227,14 @@ writes and explicitly excludes these six (they are the "legacy" files in its not
 7. **2026 is a partial year** (9 months at monthly grain, 3 quarters, January–July at the hour
   layer). It is used as an out-of-sample check and labelled as partial everywhere; never read a
    2026 figure against a full-year total.
-8. **Notebook names differ from the root** `README.md`**.** That file still refers to
-  `notebooks/CISC7204_ClassE_Team01_Visualization_updated.ipynb`; the notebook in the tree is
-   `notebooks/CISC7204_ClassE_Team01_Visualization.ipynb`. Only one visualisation notebook exists —
-   use the name given in section 1 of this file.
+8. **One visualisation notebook, one name.** The notebook in the tree is
+   `notebooks/CISC7204_ClassE_Team01_Visualization.ipynb` and the root `README.md` now uses that same
+   name. The older `..._Visualization_updated.ipynb` label is retired; only one visualisation
+   notebook exists.
 9. **Raise the execution timeout.** `--ExecutePreprocessor.timeout=3000` is enough for the M3
   pipeline; the default 30 s kills it during the 45-workbook parse.
 
 ---
-
 
 
 ## 8. How to tell a run succeeded
